@@ -7,7 +7,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import java.time.Duration;
 
 public class BaseTest {
-    protected WebDriver driver;  //создает драйвет, дальше только используем то что в setUp создали объявляя private WebDriver driver;
+    protected static WebDriver driver;  //создает драйвет, дальше только используем то что в setUp создали объявляя private WebDriver driver;
     private final String BASE_URL = "https://www.mts.by/";
 
     @BeforeEach
